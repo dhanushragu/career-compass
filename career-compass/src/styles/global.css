@@ -1,0 +1,100 @@
+/* ===========================
+   GLOBAL DESIGN SYSTEM
+=========================== */
+
+.container{
+    width:90%;
+    max-width:1280px;
+    margin:auto;
+}
+
+.section{
+    padding:90px 0;
+}
+
+.section-title{
+    font-size:44px;
+    font-weight:700;
+    color:var(--heading);
+    text-align:center;
+}
+
+.section-subtitle{
+    margin-top:18px;
+    text-align:center;
+    color:var(--text);
+    max-width:700px;
+    margin-left:auto;
+    margin-right:auto;
+    line-height:1.8;
+}
+
+/* Buttons */
+
+.btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    padding:14px 28px;
+    border-radius:12px;
+    font-weight:600;
+    transition:var(--transition);
+}
+
+.btn-primary{
+    background:var(--primary);
+    color:white;
+}
+
+.btn-primary:hover{
+    transform:translateY(-3px);
+    box-shadow:var(--shadow);
+}
+
+.btn-outline{
+    border:2px solid var(--primary);
+    color:var(--primary);
+    background:white;
+}
+
+.btn-outline:hover{
+    background:var(--primary);
+    color:white;
+}
+
+/* Cards */
+
+.card{
+    background:white;
+    border-radius:20px;
+    box-shadow:var(--shadow);
+}
+
+/* Grid */
+
+.grid-2{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:60px;
+}
+
+.grid-3{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+}
+
+/* Responsive */
+
+@media(max-width:992px){
+
+.grid-2,
+.grid-3{
+grid-template-columns:1fr;
+}
+
+.section-title{
+font-size:34px;
+}
+
+}

@@ -1,0 +1,134 @@
+.recommendation-page {
+  min-height: 75vh;
+  background: #f5f8ff;
+}
+
+.recommendation-container {
+  max-width: 900px;
+}
+
+.recommendation-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.recommendation-header h1 {
+  margin: 15px 0 10px;
+  font-size: 42px;
+  color: #101828;
+}
+
+.recommendation-header p {
+  color: #667085;
+  font-size: 17px;
+}
+
+.recommendation-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 24px;
+  padding: 45px;
+  text-align: center;
+  box-shadow: 0 15px 40px rgba(16, 24, 40, 0.06);
+}
+
+.recommendation-badge {
+  display: inline-block;
+  padding: 8px 16px;
+  border-radius: 30px;
+  background: #dbeafe;
+  color: #2563eb;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.recommendation-card h2 {
+  font-size: 36px;
+  color: #101828;
+  margin: 10px 0 15px;
+}
+
+.recommendation-card > p {
+  max-width: 700px;
+  margin: 0 auto 30px;
+  color: #667085;
+  line-height: 1.7;
+  font-size: 17px;
+}
+
+.recommendation-skills {
+  background: #f8fafc;
+  border-radius: 16px;
+  padding: 25px;
+  margin-bottom: 30px;
+}
+
+.recommendation-skills h3 {
+  margin: 0 0 10px;
+  color: #101828;
+}
+
+.recommendation-skills p {
+  margin: 0;
+  color: #475467;
+  line-height: 1.7;
+}
+
+.recommendation-actions {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.recommendation-btn,
+.recommendation-secondary-btn {
+  display: inline-block;
+  padding: 13px 24px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.recommendation-btn {
+  background: #2563eb;
+  color: #ffffff;
+}
+
+.recommendation-btn:hover {
+  background: #1d4ed8;
+}
+
+.recommendation-secondary-btn {
+  background: #ffffff;
+  color: #344054;
+  border: 1px solid #d0d5dd;
+}
+
+.recommendation-secondary-btn:hover {
+  background: #f8fafc;
+}
+
+@media (max-width: 600px) {
+  .recommendation-card {
+    padding: 30px 20px;
+  }
+
+  .recommendation-header h1 {
+    font-size: 32px;
+  }
+
+  .recommendation-card h2 {
+    font-size: 28px;
+  }
+
+  .recommendation-actions {
+    flex-direction: column;
+  }
+
+  .recommendation-btn,
+  .recommendation-secondary-btn {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}

@@ -1,0 +1,128 @@
+.about-page{
+
+    background:#F8FAFC;
+    min-height:100vh;
+
+}
+
+.about-hero{
+
+    text-align:center;
+    max-width:850px;
+    margin:0 auto 70px;
+
+}
+
+.page-badge{
+
+    display:inline-block;
+    padding:10px 20px;
+    background:#DBEAFE;
+    color:#2563EB;
+    border-radius:999px;
+    font-weight:600;
+    margin-bottom:25px;
+
+}
+
+.about-hero h1{
+
+    font-size:48px;
+    color:#111827;
+    line-height:1.2;
+    margin-bottom:25px;
+
+}
+
+.about-hero p{
+
+    font-size:18px;
+    line-height:1.8;
+    color:#6B7280;
+
+}
+
+.about-grid{
+
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:30px;
+
+}
+
+.about-card{
+
+    background:#FFFFFF;
+    border-radius:22px;
+    padding:40px;
+    border:1px solid #E5E7EB;
+    transition:.3s;
+
+}
+
+.about-card:hover{
+
+    transform:translateY(-10px);
+    box-shadow:0 20px 40px rgba(37,99,235,.10);
+
+}
+
+.about-icon{
+
+    font-size:45px;
+    color:#2563EB;
+    margin-bottom:25px;
+
+}
+
+.about-card h2{
+
+    color:#111827;
+    margin-bottom:15px;
+
+}
+
+.about-card p{
+
+    color:#6B7280;
+    line-height:1.8;
+
+}
+
+@media(max-width:992px){
+
+.about-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.about-hero h1{
+
+font-size:40px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.about-hero h1{
+
+font-size:32px;
+
+}
+
+.about-card{
+
+padding:30px 25px;
+
+}
+
+.about-hero p{
+
+font-size:16px;
+
+}
+
+}

@@ -1,0 +1,168 @@
+.cta{
+
+    background:#F8FAFC;
+
+}
+
+.cta-card{
+
+    background:linear-gradient(135deg,#2563EB,#7C3AED);
+    border-radius:30px;
+    padding:70px 50px;
+    text-align:center;
+    color:#FFFFFF;
+    overflow:hidden;
+    position:relative;
+
+}
+
+.cta-card::before{
+
+    content:"";
+    position:absolute;
+    width:320px;
+    height:320px;
+    background:rgba(255,255,255,.08);
+    border-radius:50%;
+    top:-140px;
+    right:-120px;
+
+}
+
+.cta-card::after{
+
+    content:"";
+    position:absolute;
+    width:220px;
+    height:220px;
+    background:rgba(255,255,255,.05);
+    border-radius:50%;
+    bottom:-90px;
+    left:-80px;
+
+}
+
+.cta-content{
+
+    position:relative;
+    z-index:2;
+    max-width:800px;
+    margin:auto;
+
+}
+
+.cta-icon{
+
+    width:90px;
+    height:90px;
+    border-radius:50%;
+    background:rgba(255,255,255,.15);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin:0 auto 30px;
+    font-size:38px;
+    backdrop-filter:blur(10px);
+
+}
+
+.cta-content h2{
+
+    font-size:42px;
+    font-weight:700;
+    margin-bottom:20px;
+
+}
+
+.cta-content p{
+
+    max-width:650px;
+    margin:0 auto 40px;
+    line-height:1.8;
+    font-size:18px;
+    color:#E5E7EB;
+
+}
+
+.cta-buttons{
+
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+
+}
+
+.cta-buttons .btn{
+
+    min-width:210px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:10px;
+
+}
+
+.cta-buttons .btn-primary{
+
+    background:#FFFFFF;
+    color:#2563EB;
+    border:none;
+
+}
+
+.cta-buttons .btn-primary:hover{
+
+    transform:translateY(-5px);
+
+}
+
+.cta-buttons .btn-secondary{
+
+    background:transparent;
+    color:#FFFFFF;
+    border:2px solid rgba(255,255,255,.4);
+
+}
+
+.cta-buttons .btn-secondary:hover{
+
+    background:#FFFFFF;
+    color:#2563EB;
+
+}
+
+@media(max-width:768px){
+
+.cta-card{
+
+padding:50px 25px;
+
+}
+
+.cta-content h2{
+
+font-size:32px;
+
+}
+
+.cta-content p{
+
+font-size:16px;
+
+}
+
+.cta-buttons{
+
+flex-direction:column;
+align-items:center;
+
+}
+
+.cta-buttons .btn{
+
+width:100%;
+
+}
+
+}

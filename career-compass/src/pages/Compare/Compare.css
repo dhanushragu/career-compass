@@ -1,0 +1,125 @@
+.compare-page {
+  min-height: 75vh;
+  background: #f5f8ff;
+  padding: 100px 20px 60px;
+}
+
+.compare-container {
+  max-width: 1150px;
+}
+
+.compare-header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.compare-header .section-title {
+  margin: 15px 0 12px;
+  font-size: 42px;
+  color: #101828;
+}
+
+.compare-header p {
+  max-width: 750px;
+  margin: 0 auto;
+  color: #667085;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+.compare-table-wrapper {
+  margin-top: 50px;
+  overflow-x: auto;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(15, 23, 42, 0.08);
+}
+
+.compare-table {
+  min-width: 800px;
+}
+
+.compare-table table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #ffffff;
+}
+
+.compare-table th {
+  background: #2563eb;
+  color: #ffffff;
+  padding: 18px 20px;
+  text-align: left;
+  font-size: 15px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.compare-table td {
+  padding: 20px;
+  border-bottom: 1px solid #e5e7eb;
+  color: #475467;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.compare-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.compare-table tbody tr:hover {
+  background: #f8fafc;
+}
+
+.compare-table .career-name {
+  color: #101828;
+  font-weight: 700;
+}
+
+.compare-table .salary {
+  color: #2563eb;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.compare-table .skills {
+  max-width: 350px;
+}
+
+.demand-badge {
+  display: inline-block;
+  padding: 7px 13px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.demand-badge.very-high {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.demand-badge.high {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+@media (max-width: 768px) {
+  .compare-page {
+    padding: 80px 15px 40px;
+  }
+
+  .compare-header .section-title {
+    font-size: 32px;
+  }
+
+  .compare-table-wrapper {
+    margin-top: 35px;
+  }
+}
+
+@media (max-width: 480px) {
+  .compare-header .section-title {
+    font-size: 28px;
+  }
+}
